@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "DOOMEXIT",
+  "description": "Lire les DM Instagram sans distraction",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "permissions": ["tabs"]
+}

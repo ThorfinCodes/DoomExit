@@ -1,0 +1,14 @@
+nav {
+  display: none !important;
+}
+
+a[href="/explore/"],
+a[href="/reels/"],
+a[href="/"] {
+  display: none !important;
+}
+
+main {
+  width: 100vw !important;
+  margin: 0 !important;
+}
